@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendamento Online</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<header>
+
+</header>
+<body>
+  <div class="container">
+    <h1>Agende seu horário</h1>
+    <form id="formAgendamento">
+      <label>Nome:</label>
+      <input type="text" id="nome" required>
+
+      <label>Telefone:</label>
+      <input type="tel" id="telefone" required>
+
+      <label>Serviço:</label>
+      <select id="servico" required>
+        <option value="">Selecione...</option>
+        <option value="Corte de cabelo">Corte de cabelo</option>
+        <option value="Barba">Barba</option>
+        <option value="Massagem">Combo completo</option>
+        <option value="Massagem">•Hidratação Capilar</option>
+        <option value="Massagem">•Tratamento antiqueda</option>
+        <option value="Massagem">•Esfoliação + hidratação facial</option>
+        <option value="Massagem">•Camuflagem de fios brancos</option>
+        <option value="Massagem">•Platinado / coloração masculina</option>
+        <option value="Massagem">•Relaxamento capilar </option>
+        <option value="Massagem">•Selagem capilar </option>
+      </select>
+
+      <label>Data:</label>
+      <input type="date" id="data" required>
+
+      <label>Hora:</label>
+      <select id="hora" required></select>
+
+      <button type="submit">Agendar</button>
+    </form>
+    <p id="mensagem"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
